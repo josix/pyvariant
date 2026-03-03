@@ -5,6 +5,10 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-    "matplotlib>=3.10.1",
-    "psutil>=7.0.0",
+    "setuptools>=77.0.3",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
 ]
